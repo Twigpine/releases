@@ -13,6 +13,8 @@ brew install twigpine/tap/gl                        # Homebrew
 npm install -g @twigpine/cli                        # npm
 ```
 
+If you installed the CLI from npm before the rename, uninstall that package first: see [moving from the old npm package](https://github.com/Twigpine/node/blob/main/docs/NPM_PACKAGING.md).
+
 ## Links
 
 - Website: [twigpine.com](https://twigpine.com)
